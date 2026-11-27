@@ -1,0 +1,58 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+/* Base Styles */
+@layer base {
+  :root {
+    font-family: 'Inter', sans-serif;
+    color: #f8fafc;
+    background: #080d16;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+  }
+
+  body {
+    min-width: 320px;
+    min-height: 100vh;
+    background: #080d16;
+    color: #f8fafc;
+  }
+}
+
+/* Interactive Elements */
+button {
+  cursor: pointer;
+}
+
+/* Text Selection */
+::selection {
+  background: #10b981;
+  color: #080d16;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080d16;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
